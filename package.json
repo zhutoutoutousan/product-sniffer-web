@@ -1,0 +1,32 @@
+{
+  "name": "product-sniffer-web",
+  "version": "1.0.0",
+  "description": "Product intelligence tool that analyzes URLs, extracts links, captures API calls, and generates comprehensive reports",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "nodemon server/index.js",
+    "client": "cd client && npm start",
+    "build": "cd client && npm run build",
+    "start": "node server/index.js"
+  },
+  "keywords": [
+    "product-intelligence",
+    "web-scraping",
+    "api-analysis"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "puppeteer": "^21.5.2",
+    "url": "^0.11.3",
+    "cheerio": "^1.0.0-rc.12"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2",
+    "concurrently": "^8.2.2"
+  }
+}
+
